@@ -1,7 +1,7 @@
 
 ## Hi there 👋
 
-I am **Akovi Mensah** working at **Infosys**. I am a **Software Engineer** with a demonstrated history of working in the information technology and services industry. **Skilled in Dotnet Core Web Api, RESTfull API’s, Entity Framework, Postman, Testing**. Strong engineering professional with a Bachelor of Computer Computer Science from University of Wisconsin-Madison.
+I am **Akovi Mensah** working at **Infosys**. I am a **Software Engineer** with a demonstrated history of working in the information technology and services industry. **Skilled in Dotnet Core Web Api, RESTfull API’s, Entity Framework, Postman, Testing, React, Angular**. Strong engineering professional with a Bachelor of Computer Computer Science from University of Wisconsin-Madison.
 
 
 ---
